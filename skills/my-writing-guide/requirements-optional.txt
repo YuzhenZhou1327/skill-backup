@@ -1,0 +1,2 @@
+# Only needed for scripts/check_pdf_text.py (PDF text-layer completeness check).
+pymupdf==2.3

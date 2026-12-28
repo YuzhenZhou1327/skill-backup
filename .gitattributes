@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Keep text files portable in the repository regardless of the authoring OS.
+*.md text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

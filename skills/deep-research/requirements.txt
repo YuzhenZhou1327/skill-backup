@@ -1,0 +1,4 @@
+# Tested in the project .venv with CPython 3.12.16 (Windows).
+ddgs==9.16.1
+baidusearch==1.0.3
+beautifulsoup4==4.15.0
